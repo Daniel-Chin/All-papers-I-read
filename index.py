@@ -2897,3 +2897,19 @@ modeling_the_difficulty_of_saxophone_music = Paper(
     abstract = r'''     In learning music, difficulty is an important factor in choice of repertoire, choice of tempo, and structure of practice. These choices are typically done with the guidance of a teacher; however, not all learners have access to one. While piano and strings have had some attention devoted to automated difficulty estimation, wind instruments have so far been under-served. In this paper, we propose a method for estimating the difficulty of pieces for winds and implement it for the tenor saxophone. We take the cost-of-traversal approach, modelling the part as a sequence of transitions -- note pairs. We estimate transition costs from newly collected recordings of trill speeds, comparing representations of saxophone fingerings at various levels of expert input. We then compute and visualise the cost of the optimal path through the part, at a given tempo. While we present this model for the tenor saxophone, the same pipeline can be applied to other woodwinds, and our experiments show that with appropriate feature design, only a small proportion of possible trills is needed to estimate the costs well. Thus, we present a practical way of diversifying the capabilities of MIR in music education to the wind family of instruments. ''',
     tags = [T.ismir2025, T.music_performance_psychology],
 )
+
+gd_retriever_controllable_generative_text_music_retrieval_with_diffusion_models = Paper(
+    apa = r'''Guinot, J., Quinton, E., & Fazekas, G. (2025). GD-Retriever: Controllable Generative Text-Music Retrieval with Diffusion Models. arXiv preprint arXiv:2506.17886.''',
+    bib = r'''@article{guinot2025gd,
+  title={GD-Retriever: Controllable Generative Text-Music Retrieval with Diffusion Models},
+  author={Guinot, Julien and Quinton, Elio and Fazekas, Gy{\"o}rgy},
+  journal={arXiv preprint arXiv:2506.17886},
+  year={2025}
+}''',
+    abstract = r''' Multimodal contrastive models have achieved strong performance in text-audio retrieval and zero-shot settings, but improving joint embedding spaces remains an active research area. Less attention has been given to making these systems controllable and interactive for users. In text-music retrieval, the ambiguity of freeform language creates a many-to-many mapping, often resulting in inflexible or unsatisfying results. \nWe introduce Generative Diffusion Retriever (GDR), a novel framework that leverages diffusion models to generate queries in a retrieval-optimized latent space. This enables controllability through generative tools such as negative prompting and denoising diffusion implicit models (DDIM) inversion, opening a new direction in retrieval control. GDR improves retrieval performance over contrastive teacher models and supports retrieval in audio-only latent spaces using non-jointly trained encoders. Finally, we demonstrate that GDR enables effective post-hoc manipulation of retrieval behavior, enhancing interactive control for text-music retrieval tasks. ''',
+    tags = [T.ismir2025, T.presented_in_mus_x_lab],
+    my_notes = r'''
+slides: https://drive.google.com/drive/folders/1LYKvf6v2WFJRPWoeyr0VoeU2hZWAk3cj?usp=drive_link  
+Generative retrieval.  
+'''
+)
