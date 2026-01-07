@@ -2913,3 +2913,63 @@ slides: https://drive.google.com/drive/folders/1LYKvf6v2WFJRPWoeyr0VoeU2hZWAk3cj
 Generative retrieval.  
 '''
 )
+
+video_models_are_zero_shot_learners_and_reasoners = Paper(
+    apa = r'''Wiedemer, T., Li, Y., Vicol, P., Gu, S. S., Matarese, N., Swersky, K., ... & Geirhos, R. (2025). Video models are zero-shot learners and reasoners. arXiv preprint arXiv:2509.20328.''',
+    bib = r'''@article{wiedemer2025video,
+  title={Video models are zero-shot learners and reasoners},
+  author={Wiedemer, Thadd{\"a}us and Li, Yuxuan and Vicol, Paul and Gu, Shixiang Shane and Matarese, Nick and Swersky, Kevin and Kim, Been and Jaini, Priyank and Geirhos, Robert},
+  journal={arXiv preprint arXiv:2509.20328},
+  year={2025}
+}''',
+    abstract = r'''The remarkable zero-shot capabilities of Large Language Models (LLMs) have propelled natural language processing from task-specific models to unified, generalist foundation models. This transformation emerged from simple primitives: large, generative models trained on web-scale data. Curiously, the same primitives apply to today's generative video models. Could video models be on a trajectory towards general-purpose vision understanding, much like LLMs developed general-purpose language understanding? We demonstrate that Veo 3 can solve a broad variety of tasks it wasn't explicitly trained for: segmenting objects, detecting edges, editing images, understanding physical properties, recognizing object affordances, simulating tool use, and more. These abilities to perceive, model, and manipulate the visual world enable early forms of visual reasoning like maze and symmetry solving. Veo's emergent zero-shot capabilities indicate that video models are on a path to becoming unified, generalist vision foundation models. ''',
+    tags = [T.presented_in_mus_x_lab],
+    my_notes = r'''
+slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
+'''
+)
+
+the_rhythm_in_anything_audio_prompted_drums_generation_with_masked_language_modeling = Paper(
+    apa = r'''O'Reilly, P., Barnett, J., Garcia, H. F., Chu, A., Pruyne, N., Seetharaman, P., & Pardo, B. (2025). The Rhythm In Anything: Audio-Prompted Drums Generation with Masked Language Modeling. arXiv preprint arXiv:2509.15625.''',
+    bib = r'''@article{o2025rhythm,
+  title={The Rhythm In Anything: Audio-Prompted Drums Generation with Masked Language Modeling},
+  author={O'Reilly, Patrick and Barnett, Julia and Garcia, Hugo Flores and Chu, Annie and Pruyne, Nathan and Seetharaman, Prem and Pardo, Bryan},
+  journal={arXiv preprint arXiv:2509.15625},
+  year={2025}
+}''',
+    abstract = r'''Musicians and nonmusicians alike use rhythmic sound gestures, such as tapping and beatboxing, to express drum patterns. While these gestures effectively communicate musical ideas, realizing these ideas as fully-produced drum recordings can be time-consuming, potentially disrupting many creative workflows. To bridge this gap, we present TRIA (The Rhythm In Anything), a masked transformer model for mapping rhythmic sound gestures to high-fidelity drum recordings. Given an audio prompt of the desired rhythmic pattern and a second prompt to represent drumkit timbre, TRIA produces audio of a drumkit playing the desired rhythm (with appropriate elaborations) in the desired timbre. Subjective and objective evaluations show that a TRIA model trained on less than 10 hours of publicly-available drum data can generate high-quality, faithful realizations of sound gestures across a wide range of timbres in a zero-shot manner. ''',
+    tags = [T.ismir2025, T.presented_in_mus_x_lab],
+    my_notes = r'''
+slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
+'''
+)
+
+count_the_notes_histogram_based_supervision_for_automatic_music_transcription = Paper(
+    apa = r'''Yaffe, J., Maman, B., Müller, M., & Bermano, A. H. (2025). Count The Notes: Histogram-Based Supervision for Automatic Music Transcription. arXiv preprint arXiv:2511.14250.''',
+    bib = r'''@article{yaffe2025count,
+  title={Count The Notes: Histogram-Based Supervision for Automatic Music Transcription},
+  author={Yaffe, Jonathan and Maman, Ben and M{\"u}ller, Meinard and Bermano, Amit H},
+  journal={arXiv preprint arXiv:2511.14250},
+  year={2025}
+}''',
+    abstract = r'''Automatic Music Transcription (AMT) converts audio recordings into symbolic musical representations. Training deep neural networks (DNNs) for AMT typically requires strongly aligned training pairs with precise frame-level annotations. Since creating such datasets is costly and impractical for many musical contexts, weakly aligned approaches using segment-level annotations have gained traction. However, existing methods often rely on Dynamic Time Warping (DTW) or soft alignment loss functions, both of which still require local semantic correspondences, making them error-prone and computationally expensive. In this article, we introduce CountEM, a novel AMT framework that eliminates the need for explicit local alignment by leveraging note event histograms as supervision, enabling lighter computations and greater flexibility. Using an Expectation-Maximization (EM) approach, CountEM iteratively refines predictions based solely on note occurrence counts, significantly reducing annotation efforts while maintaining high transcription accuracy. Experiments on piano, guitar, and multi-instrument datasets demonstrate that CountEM matches or surpasses existing weakly supervised methods, improving AMT's robustness, scalability, and efficiency. Our project page is available at this https URL. ''',
+    tags = [T.ismir2025, T.presented_in_mus_x_lab],
+    my_notes = r'''
+slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
+'''
+)
+
+pianovam_a_multimodal_piano_performance_dataset = Paper(
+    apa = r'''Kim, Y., Park, J., Bae, J., Kim, K., Kwon, T., Lerch, A., & Nam, J. (2025). Pianovam: A multimodal piano performance dataset. arXiv preprint arXiv:2509.08800.''',
+    bib = r'''@article{kim2025pianovam,
+  title={Pianovam: A multimodal piano performance dataset},
+  author={Kim, Yonghyun and Park, Junhyung and Bae, Joonhyung and Kim, Kirak and Kwon, Taegyun and Lerch, Alexander and Nam, Juhan},
+  journal={arXiv preprint arXiv:2509.08800},
+  year={2025}
+}''',
+    abstract = r'''     The multimodal nature of music performance has driven increasing interest in data beyond the audio domain within the music information retrieval (MIR) community. This paper introduces PianoVAM, a comprehensive piano performance dataset that includes videos, audio, MIDI, hand landmarks, fingering labels, and rich metadata. The dataset was recorded using a Disklavier piano, capturing audio and MIDI from amateur pianists during their daily practice sessions, alongside synchronized top-view videos in realistic and varied performance conditions. Hand landmarks and fingering labels were extracted using a pretrained hand pose estimation model and a semi-automated fingering annotation algorithm. We discuss the challenges encountered during data collection and the alignment process across different modalities. Additionally, we describe our fingering annotation method based on hand landmarks extracted from videos. Finally, we present benchmarking results for both audio-only and audio-visual piano transcription using the PianoVAM dataset and discuss additional potential applications. ''',
+    tags = [T.ismir2025, T.presented_in_mus_x_lab],
+    my_notes = r'''
+slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
+'''
+)
