@@ -2971,5 +2971,6 @@ pianovam_a_multimodal_piano_performance_dataset = Paper(
     tags = [T.ismir2025, T.presented_in_mus_x_lab],
     my_notes = r'''
 slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
+Would work well with MirrorFugue.  
 '''
 )
