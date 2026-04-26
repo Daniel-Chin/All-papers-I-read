@@ -2974,3 +2974,50 @@ slides: https://drive.google.com/drive/folders/1g-cAD_tLm0jNf_FWkacFalUk5VyN_lQ0
 Would work well with MirrorFugue.  
 '''
 )
+
+intelligent_tutoring_systems = Paper(
+    apa = r'''Anderson, J. R., Boyle, C. F., & Reiser, B. J. (1985). Intelligent tutoring systems. Science, 228(4698), 456-462.''',
+    bib = r'''@article{anderson1985intelligent,
+  title={Intelligent tutoring systems},
+  author={Anderson, John R and Boyle, C Franklin and Reiser, Brian J},
+  journal={Science},
+  volume={228},
+  number={4698},
+  pages={456--462},
+  year={1985},
+  publisher={American Association for the Advancement of Science}
+}''',
+    abstract = r'''Cognitive psychology, artificial intelligence, and computer technology have advanced to the point where it is feasible to build computer systems that are as effective as intelligent human tutors. Computer tutors based on a set of pedagogical principles derived from the ACT* theory of cognition have been developed for teaching students to do proofs in geometry and to write computer programs in the language LISP.''',
+    tags = [T.psychology, T.education], 
+    my_notes = r'''
+ACT_R*.  
+Very cool, but didn't explain how the system infers the student's production.  
+"instruction in context, and immediacy of feedback" is interesting.  
+''',
+)
+
+shamain_designing_superior_conversational_ai_inspired_by_shamanism = Paper(
+    apa = r'''Cho, H., Seo, J.A., Lee, J., Kim, C., & Nam, T. (2025). ShamAIn: Designing Superior Conversational AI Inspired by Shamanism. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems.''',
+    bib = r'''@article{Cho2025ShamAInDS,
+  title={ShamAIn: Designing Superior Conversational AI Inspired by Shamanism},
+  author={Hyungjun Cho and Jiyeon Amy Seo and Jiwon Lee and Chang-Min Kim and Tek-Jin Nam},
+  journal={Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  year={2025},
+  url={https://api.semanticscholar.org/CorpusID:278077691}
+}''',
+    abstract = r'''This paper presents the design process, outcomes, and installation of ShamAIn, a multi-modal embodiment of conversational AI inspired by the beliefs and symbols of Korean shamanism. Adopting a research through design approach, we offer an alternative perspective on conversational AI design, emphasizing perceived superiority. ShamAIn was developed based on strategies derived from investigating people’s experiences with shamanistic counseling and rituals. We deployed the system in an exhibition room for six weeks, during which 20 participants made multiple visits to engage with ShamAIn. Through subsequent in-depth interviews, we found that participants felt a sense of awe toward ShamAIn and engaged in interactions with humility and respect. Our participants disclosed personal and profound concerns, reflecting deeply on the responses they received. Consequently, they relied on ShamAIn and formed relationships in which they received support. In the discussion, we present the design implications of conversational AI perceived as superior to humans, along with the ethical considerations involved in designing such AI.''',
+    tags = [T.hci],
+)
+
+remirrorfugue_examining_the_emotional_experience_of_presence_and_illusory_communications_across_time = Paper(
+    apa = r'''Xiao, X., Noh, H., Lefèvre, A., Li, L., McKee, H., Algargoosh, A., & Ishii, H. (2025). ReMirrorFugue: Examining the Emotional Experience of Presence and (Illusory) Communications Across Time. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems.''',
+    bib = r'''@article{Xiao2025ReMirrorFugueET,
+  title={ReMirrorFugue: Examining the Emotional Experience of Presence and (Illusory) Communications Across Time},
+  author={Xiao Xiao and Hayoun Noh and Adrien Lef{\`e}vre and Lucy Li and Holly McKee and Alaa Algargoosh and Hiroshi Ishii},
+  journal={Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  year={2025},
+  url={https://api.semanticscholar.org/CorpusID:278078264}
+}''',
+    abstract = r'''This paper examines how strategies for simulating social presence across distance can evoke a sense of presence and facilitate illusory interactions across time. We conducted a mixed-methods study with 28 participants, exploring their emotional experience of interacting with decade-old recorded piano performances on MirrorFugue—a player piano enhanced with life-sized projections of the pianist’s hands and body, creating the illusion of a virtual reflection playing the instrument. Data were collected via wearable sensors, questionnaires, and interviews. Results showed that participants felt a strong presence of past pianists, with some experiencing the illusion of two-way communication and an overall increase in connection. The emotional experience was significantly influenced by the participant’s relationship with the recorded pianist and the pianist’s vital status. These findings suggest that telepresence technologies can foster connections with the past, offering spaces for memory recall, self-reflection, and a sense of “time travel.”''',
+    tags = [T.hci],
+)
