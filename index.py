@@ -3021,3 +3021,69 @@ remirrorfugue_examining_the_emotional_experience_of_presence_and_illusory_commun
     abstract = r'''This paper examines how strategies for simulating social presence across distance can evoke a sense of presence and facilitate illusory interactions across time. We conducted a mixed-methods study with 28 participants, exploring their emotional experience of interacting with decade-old recorded piano performances on MirrorFugue—a player piano enhanced with life-sized projections of the pianist’s hands and body, creating the illusion of a virtual reflection playing the instrument. Data were collected via wearable sensors, questionnaires, and interviews. Results showed that participants felt a strong presence of past pianists, with some experiencing the illusion of two-way communication and an overall increase in connection. The emotional experience was significantly influenced by the participant’s relationship with the recorded pianist and the pianist’s vital status. These findings suggest that telepresence technologies can foster connections with the past, offering spaces for memory recall, self-reflection, and a sense of “time travel.”''',
     tags = [T.hci],
 )
+
+rejection_improves_reliability_training_llms_to_refuse_unknown_questions_using_rl_from_knowledge_feedback = Paper(
+    apa = r'''Xu, H., Zhu, Z., Zhang, S., Ma, D., Fan, S., Chen, L., & Yu, K. (2024). Rejection improves reliability: Training llms to refuse unknown questions using rl from knowledge feedback. arXiv preprint arXiv:2403.18349.''',
+    bib = r'''@article{xu2024rejection,
+  title={Rejection improves reliability: Training llms to refuse unknown questions using rl from knowledge feedback},
+  author={Xu, Hongshen and Zhu, Zichen and Zhang, Situo and Ma, Da and Fan, Shuai and Chen, Lu and Yu, Kai},
+  journal={arXiv preprint arXiv:2403.18349},
+  year={2024}
+}''',
+    abstract = r''' Large Language Models (LLMs) often generate erroneous outputs, known as hallucinations, due to their limitations in discerning questions beyond their knowledge scope. While addressing hallucination has been a focal point in research, previous efforts primarily concentrate on enhancing correctness without giving due consideration to the significance of rejection mechanisms. In this paper, we conduct a comprehensive examination of the role of rejection, introducing the notion of model reliability along with corresponding metrics. These metrics measure the model's ability to provide accurate responses while adeptly rejecting questions exceeding its knowledge boundaries, thereby minimizing hallucinations. To improve the inherent reliability of LLMs, we present a novel alignment framework called Reinforcement Learning from Knowledge Feedback (RLKF). RLKF leverages knowledge feedback to dynamically determine the model's knowledge boundary and trains a reliable reward model to encourage the refusal of out-of-knowledge questions. Experimental results on mathematical questions affirm the substantial efficacy of RLKF in significantly enhancing LLM reliability. ''',
+    tags = [ T.llm_knowability ],
+    my_notes = r'''
+https://docs.google.com/document/d/1f7NhI5VzD2wrnGhy8Y1AoHyF6lAhBPHoiTy7DsoVnsQ/edit?usp=sharing
+''',
+)
+
+r_tuning_instructing_large_language_models_to_say_i_don_t_know = Paper(
+    apa = r'''Zhang, H., Diao, S., Lin, Y., Fung, Y., Lian, Q., Wang, X., ... & Zhang, T. (2024, June). R-tuning: Instructing large language models to say ‘i don’t know’. In Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 7113-7139).''',
+    bib = r'''@inproceedings{zhang2024r,
+  title={R-tuning: Instructing large language models to say ‘i don’t know’},
+  author={Zhang, Hanning and Diao, Shizhe and Lin, Yong and Fung, Yi and Lian, Qing and Wang, Xingyao and Chen, Yangyi and Ji, Heng and Zhang, Tong},
+  booktitle={Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  pages={7113--7139},
+  year={2024}
+}''',
+    abstract = r'''Large language models (LLMs) have revolutionized numerous domains with their impressive performance but still face their challenges. A predominant issue is the propensity for these models to generate non-existent facts, a concern termed hallucination. Our research is motivated by the observation that previous instruction tuning methods force the model to complete a sentence no matter whether the model knows the knowledge or not. When the question is out of the parametric knowledge, it will try to make up something and fail to indicate when it lacks knowledge. In this paper, we present a new approach called Refusal-Aware Instruction Tuning (R-Tuning). This approach is formalized by first identifying the disparity in knowledge encompassed by pre-trained parameters compared to that of instruction tuning data. Then, we construct the refusal-aware data based on the knowledge intersection, to tune LLMs to refrain from responding to questions beyond its parametric knowledge. Experimental results demonstrate R-Tuning effectively improves a model’s ability to answer known questions and refrain from answering unknown questions. Furthermore, when tested on out-of-domain datasets, the refusal ability was found to be a meta-skill that could be generalized to other tasks. Further analysis surprisingly finds that learning the uncertainty results in better calibration and an improved ability to estimate the uncertainty than uncertainty-based testing. Our code is available at https://github.com/shizhediao/R-Tuning''',
+    tags = [ T.llm_knowability ],
+    my_notes = r'''
+https://docs.google.com/document/d/1f7NhI5VzD2wrnGhy8Y1AoHyF6lAhBPHoiTy7DsoVnsQ/edit?usp=sharing
+''',
+)
+
+stem_jepa_a_joint_embedding_predictive_architecture_for_musical_stem_compatibility_estimation = Paper(
+    apa = r'''Riou, A., Lattner, S., Hadjeres, G., Anslow, M., & Peeters, G. (2024). Stem-JEPA: A Joint-Embedding Predictive Architecture for Musical Stem Compatibility Estimation. International Society for Music Information Retrieval Conference.''',
+    bib = r'''@inproceedings{Riou2024StemJEPAAJ,
+  title={Stem-JEPA: A Joint-Embedding Predictive Architecture for Musical Stem Compatibility Estimation},
+  author={Alain Riou and Stefan Lattner and Ga{\"e}tan Hadjeres and Michael Anslow and Geoffroy Peeters},
+  booktitle={International Society for Music Information Retrieval Conference},
+  year={2024},
+  url={https://api.semanticscholar.org/CorpusID:271709566}
+}''',
+    abstract = r'''This paper explores the automated process of determining stem compatibility by identifying audio recordings of single instruments that blend well with a given musical context. To tackle this challenge, we present Stem-JEPA, a novel Joint-Embedding Predictive Architecture (JEPA) trained on a multi-track dataset using a self-supervised learning approach. Our model comprises two networks: an encoder and a predictor, which are jointly trained to predict the embeddings of compatible stems from the embeddings of a given context, typically a mix of several instruments. Training a model in this manner allows its use in estimating stem compatibility - retrieving, aligning, or generating a stem to match a given mix - or for downstream tasks such as genre or key estimation, as the training paradigm requires the model to learn information related to timbre, harmony, and rhythm. We evaluate our model's performance on a retrieval task on the MUSDB18 dataset, testing its ability to find the missing stem from a mix and through a subjective user study. We also show that the learned embeddings capture temporal alignment information and, finally, evaluate the representations learned by our model on several downstream tasks, highlighting that they effectively capture meaningful musical features.''',
+    tags = [ T.jepa_or_jem ],
+    my_notes = r'''
+https://docs.google.com/presentation/d/1q66ddusKQbjGpuzL8p_hsdowbMksxRxsbSxHsUn00j4/edit?usp=sharing
+''',
+)
+
+bird_behavior_induction_via_representation_structure_distillation = Paper(
+    apa = r'''Pogoncheff, G., & Beyeler, M. (2026, April). BIRD: Behavior Induction via Representation-structure Distillation. In International Conference on Learning Representations (Vol. 2026, pp. 155588-155620).''',
+    bib = r'''@inproceedings{pogoncheff2026bird,
+  title={BIRD: Behavior Induction via Representation-structure Distillation},
+  author={Pogoncheff, Galen and Beyeler, Michael},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={155588--155620},
+  year={2026}
+}''',
+    abstract = r''' Human-aligned deep learning models exhibit behaviors consistent with human values, such as robustness, fairness, and honesty. Transferring these behavioral properties to models trained on different tasks or data distributions remains challenging: aligned behavior is easily forgotten during fine-tuning, and collecting task-specific data that preserves this behavior can be prohibitively costly. We introduce BIRD (Behavior Induction via Representation-structure Distillation), a flexible framework for transferring aligned behavior by matching the internal representation structure of a student model to that of a teacher. Applied to out-of-distribution robustness in image classification, BIRD outperforms fine-tuning, transfer learning, and continual learning methods, improving robust accuracy by up to 16% over the next strongest baseline. It remains effective even when the teacher is trained on a much simpler dataset and is 25× smaller than the student. In a large-scale study of over 400 teacher-student pairs, we show that three interpretable and computable properties of the teacher's representations (i.e., task relevance, behavioral relevance, and complementary knowledge) explain up to 85% of the variance in transfer success. These insights offer practical guidance for teacher selection and design. BIRD turns small, well-aligned models into scalable alignment seeds, removing a key bottleneck in deploying safe AI systems in the wild. ''',
+    tags = [T.presented_in_mus_x_lab],
+    my_notes = r'''
+https://docs.google.com/presentation/d/1BOL397qhm9rC5bn1X0pOawZJ-A_Av8WuunUOd0NdoOs/edit?usp=sharing
+Use CKA to tie NN behavior to internal representation.  
+Transfer teacher qualities to student.
+''',
+)

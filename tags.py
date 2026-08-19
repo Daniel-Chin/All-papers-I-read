@@ -70,3 +70,4 @@ class Tag(Enum):
     presented_at_nanjing_yishu = auto()
     ismir2025 = auto()
     music_performance_psychology = auto()
+    llm_knowability = auto()
