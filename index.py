@@ -2713,12 +2713,14 @@ of the student's field.
 )
 
 learning_by_teaching_designing_teachable_agents_to_support_children_s_pronunciation_skill_learning = Paper(
-    apa = r'''Wang, C., Zhang, Y.-J., Burget, L., & Dillenbourg, P. (2025). Learning by Teaching: Designing Teachable Agents to Support Children's Pronunciation Skill Learning. In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems.''',
+    apa = r'''Wang, C., Zhang, Y., Burget, L., & Dillenbourg, P. (2025). Learning by Teaching: Designing Teachable Agents to Support Children's Pronunciation Skill Learning. In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1–8). https://doi.org/10.1145/3706599.3719863''',
     bib = r'''@article{wang2025learning,
   title={Learning by Teaching: Designing Teachable Agents to Support Children's Pronunciation Skill Learning},
-  author={Chenyang Wang and Yu-Jing Zhang and Lucas Burget and Pierre Dillenbourg},
+  author={Chenyang Wang and Yujing Zhang and Lucas Burget and Pierre Dillenbourg},
   journal={Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems},
-  year={2025}
+  pages={1--8},
+  year={2025},
+  doi={10.1145/3706599.3719863}
 }''',
     abstract = r'''Pronunciation is a critical yet challenging aspect of language acquisition, especially for children. In this work, we propose a new teachable agent system designed to support children's pronunciation learning through a Learning-by-Teaching paradigm to address this, featuring the Phoneme-level Mispronunciation Projection (PMP) method. This method enhances learning by having the agent reproduce or exaggerate children's mispronunciations, encouraging their correction and practice. We implemented a prototype system featuring both virtual and physical embodiments of teachable agents, allowing us to explore their effectiveness in motivating children. In a pilot study with 27 children aged 7-9, we evaluated the PMP method's perceived performance, children's motivation to teach, and the influence of agent embodiment (virtual vs. physical robots). Results demonstrate the effectiveness of PMP in supporting pronunciation learning and highlight the physical robot's advantages in fostering engagement. This work also offers initial design implications for future teachable agents to support children's pronunciation skill learning.''',
     tags = [T.chi2025, T.education],
@@ -2843,12 +2845,15 @@ expected_return_symmetries = Paper(
 )
 
 playability_prediction_in_digital_guitar_learning_using_interpretable_student_and_song_representations = Paper(
-    apa = r'''Müllerschön, M., Klapuri, A., Rodriguez, M., & Cardin, C. (2025, September). PLAYABILITY PREDICTION IN DIGITAL GUITAR LEARNING USING INTERPRETABLE STUDENT AND SONG REPRESENTATIONS. In Ismir 2025 Hybrid Conference.''',
+    apa = r'''Müllerschön, M., Klapuri, A., Rodriguez, M., & Cardin, C. (2025). Playability prediction in digital guitar learning using interpretable student and song representations. In Proceedings of the 26th International Society for Music Information Retrieval Conference (pp. 631–637). https://doi.org/10.5281/zenodo.17706543''',
     bib = r'''@inproceedings{mullerschon2025playability,
-  title={PLAYABILITY PREDICTION IN DIGITAL GUITAR LEARNING USING INTERPRETABLE STUDENT AND SONG REPRESENTATIONS},
+  title={Playability Prediction in Digital Guitar Learning Using Interpretable Student and Song Representations},
   author={M{\"u}llersch{\"o}n, Manuel and Klapuri, Anssi and Rodriguez, Marcelo and Cardin, Christian},
-  booktitle={Ismir 2025 Hybrid Conference},
-  year={2025}
+  booktitle={Proceedings of the 26th International Society for Music Information Retrieval Conference},
+  address={Daejeon, South Korea},
+  pages={631--637},
+  year={2025},
+  doi={10.5281/zenodo.17706543}
 }''',
     abstract = r'''Digital music learning applications have become a popular option for self-guided learning of musical instruments. Personalization of the learning curriculum in such applications hinges on two essential components: The learning unit (song arrangement) and the learner (student). While previous research has focused extensively on quantifying and characterizing the musical content, learner representation remains largely unexplored. In this paper, we introduce interpretable representations for these components, in the context of digital guitar learning.
 
